@@ -1,4 +1,6 @@
 [
     { "rule1": "ul#nav, .a .b, ul.a.b {}", "rule2": "div > a, .c .d, li.active {}", "expected": true },
-    { "rule1": "ul#nav, .a .b, ul.a.b {}", "rule2": "div > a, .c .d .e, li.active {}", "expected": false }
+    { "rule1": "ul#nav, .a .b, ul.a.b {}", "rule2": "div > a, .c .d .e, li.active {}", "expected": false },
+    { "rule1": "div .x {}", "rule2": ".y span {}", "expected": true },
+    { "rule1": ".y span {}", "rule2": "div .x {}", "expected": true }
 ]
