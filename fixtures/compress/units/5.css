@@ -1,0 +1,22 @@
+/*
+  issue #426 added min()/max()/clamp() to the math functions where a zero value
+  keeps its unit. The same rule applies to the other CSS math functions: inside
+  round(), mod(), rem(), hypot(), abs() etc. a unitless zero is a <number>, not a
+  zero <length>, so dropping the unit turns a valid value into an invalid one.
+*/
+
+.round {
+    width: round(0px, 3px);
+    height: round(nearest, 0px, 3px);
+}
+.mod-rem {
+    width: mod(0px, 3px);
+    height: rem(0px, 3px);
+}
+.hypot-abs {
+    width: hypot(0px, 3px);
+    height: abs(0px);
+}
+.nested {
+    width: calc(1px + round(0px, 3px));
+}
