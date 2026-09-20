@@ -1,0 +1,6 @@
+/* issue #483: calc() in media features must not drop the @media rule */
+@media screen and (min-width: calc(300px + 760px + 20px + 200px)) {
+    .anyClass {
+        display: block;
+    }
+}
