@@ -1,0 +1,19 @@
+/*
+    Issue #478
+    Unrelated equal declarations can still be pulled out. The longhand
+    that a remaining shorthand would reset must stay after that shorthand.
+*/
+
+.a {
+    background: none;
+    background-size: cover;
+    color: red;
+    display: block;
+}
+
+.b {
+    background: url(x);
+    background-size: cover;
+    color: red;
+    display: block;
+}

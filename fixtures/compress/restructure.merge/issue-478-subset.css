@@ -1,0 +1,16 @@
+/*
+    Issue #478
+    Subset merge: the later rule has an extra shorthand. Do not keep the
+    shared longhand in the merged rule before that shorthand.
+*/
+
+.a {
+    background-size: 1;
+    b: cccccccc;
+}
+
+.b {
+    background: some;
+    background-size: 1;
+    b: cccccccc;
+}

@@ -1,0 +1,19 @@
+/*
+    Issue #478
+    !important on the longhand makes order irrelevant, so it is still
+    safe to extract `background-size` in front of `background`.
+*/
+
+.a {
+    background: none;
+    background-size: 1 !important;
+    color: red;
+    display: block;
+}
+
+.b {
+    background: some;
+    background-size: 1 !important;
+    color: red;
+    display: block;
+}

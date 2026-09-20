@@ -1,0 +1,17 @@
+/*
+    Issue #478
+    `all` resets almost every property. Extracting `color`/`display` into
+    a shared rule in front of a leftover `all` would wipe them.
+*/
+
+.a {
+    all: unset;
+    color: red;
+    display: block;
+}
+
+.b {
+    all: initial;
+    color: red;
+    display: block;
+}

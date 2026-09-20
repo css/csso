@@ -1,0 +1,18 @@
+/*
+    Issue #478
+    Do not extract a longhand into a shared rule that sits before a
+    later shorthand. `background` resets `background-size`, so leaving
+    `background-size` first wipes it in the browser.
+*/
+
+.a {
+    background: none;
+    background-size: 1;
+    b: c;
+}
+
+.b {
+    background: some;
+    background-size: 1;
+    b: c;
+}

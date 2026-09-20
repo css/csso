@@ -1,0 +1,16 @@
+/*
+    Issue #478
+    Subset merge where the extra shorthand stays in the earlier rule is
+    safe: `background` then `background-size` keeps the longhand.
+*/
+
+.a {
+    background: none;
+    background-size: 1;
+    b: cccccccc;
+}
+
+.b {
+    background-size: 1;
+    b: cccccccc;
+}

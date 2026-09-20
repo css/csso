@@ -1,0 +1,18 @@
+/*
+    Issue #417
+    Same class of bug as #478: extracting `border-bottom` and then
+    applying `border` afterwards resets the bottom edge.
+*/
+
+.class1 {
+    border-bottom: 1px solid black;
+}
+
+.class2 {
+    border: 0;
+    border-bottom: 1px solid black;
+}
+
+.class3 {
+    border: 0;
+}
