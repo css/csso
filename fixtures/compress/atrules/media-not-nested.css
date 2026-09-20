@@ -1,0 +1,27 @@
+/* issue #476: nested `not` in media conditions must not drop the @media rule */
+@media (max-width: 701px) and (not (any-pointer: fine)) {
+    .a { color: red; }
+}
+
+@media (not (color)) {
+    .b { color: blue; }
+}
+
+@media (max-width: 701px) and (not (any-pointer: fine)), (hover: none) {
+    .c { color: green; }
+}
+
+@media not screen {
+    .d { color: black; }
+}
+
+@media (max-width: 701px) and (not (any-pointer: fine)) {
+    .x { color: red; }
+}
+
+@media (max-width: 701px) and (not (any-pointer: fine)) {
+    .y { color: blue; }
+}
+
+@media (max-width: 701px) and (not (any-pointer: fine)) {
+}

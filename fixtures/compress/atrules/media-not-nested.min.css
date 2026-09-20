@@ -1,0 +1,1 @@
+@media (max-width: 701px) and (not (any-pointer: fine)){.a{color:red}}@media (not (color)){.b{color:#00f}}@media (max-width: 701px) and (not (any-pointer: fine)), (hover: none){.c{color:green}}@media not screen{.d{color:#000}}@media (max-width: 701px) and (not (any-pointer: fine)){.x{color:red}.y{color:#00f}}
