@@ -1,0 +1,9 @@
+.no-border {
+    background: red;
+    background-size: 20px 30px;
+}
+
+.red-border {
+    background: blue;
+    background-size: 20px 30px;
+}

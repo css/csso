@@ -1,0 +1,9 @@
+.no-border {
+    border: 0 solid transparent;
+    border-width: 1px;
+}
+
+.red-border {
+    border: 0 solid red;
+    border-width: 1px;
+}

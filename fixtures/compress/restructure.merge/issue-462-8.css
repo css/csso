@@ -1,0 +1,13 @@
+div {
+    background-size: 20px 30px;
+    background: red;
+}
+
+.b {
+    font-size: 20px;
+}
+
+.c {
+    background-size: 20px 30px;
+    color: blue;
+}

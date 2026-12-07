@@ -1,0 +1,8 @@
+.a {
+    background: red;
+    background-size: 20px 30px;
+}
+
+.b {
+    background-size: 20px 30px;
+}
